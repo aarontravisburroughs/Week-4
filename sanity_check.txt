@@ -1,0 +1,1 @@
+StreamList v1.5.3 - Sidebar TV Shows link with icon added and verified.
